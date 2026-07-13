@@ -1,0 +1,62 @@
+[
+    {
+        "username": "admin",
+        "action": "LOGIN",
+        "details": "",
+        "timestamp": "2026-07-03 18:03:18"
+    },
+    {
+        "username": "admin",
+        "action": "LOGOUT",
+        "details": "",
+        "timestamp": "2026-07-03 18:04:08"
+    },
+    {
+        "username": "Akshit",
+        "action": "LOGIN",
+        "details": "",
+        "timestamp": "2026-07-03 18:05:09"
+    },
+    {
+        "username": "Akshit",
+        "action": "PROMPT_CREATED",
+        "details": "Python Code Reviewer",
+        "timestamp": "2026-07-03 18:16:55"
+    },
+    {
+        "username": "Akshit",
+        "action": "PROMPT_CREATED",
+        "details": "SQL Optimizer",
+        "timestamp": "2026-07-03 18:18:25"
+    },
+    {
+        "username": "Akshit",
+        "action": "PROMPT_CREATED",
+        "details": "Resume Generator",
+        "timestamp": "2026-07-03 18:19:37"
+    },
+    {
+        "username": "Akshit",
+        "action": "PROMPT_CREATED",
+        "details": "FastAPI API Builder",
+        "timestamp": "2026-07-03 18:20:05"
+    },
+    {
+        "username": "Akshit",
+        "action": "LOGIN",
+        "details": "",
+        "timestamp": "2026-07-03 18:21:13"
+    },
+    {
+        "username": "Akshit",
+        "action": "LOGIN",
+        "details": "",
+        "timestamp": "2026-07-03 18:41:10"
+    },
+    {
+        "username": "Akshit",
+        "action": "PROMPT_CREATED",
+        "details": "sports",
+        "timestamp": "2026-07-03 18:42:03"
+    }
+]

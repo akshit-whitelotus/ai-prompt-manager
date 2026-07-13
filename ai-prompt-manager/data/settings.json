@@ -1,0 +1,65 @@
+{
+    "application": {
+        "name": "AI Prompt Management System",
+        "version": "1.0.0",
+        "author": "AI Prompt Manager",
+        "python_version": "3.12+"
+    },
+    "storage": {
+        "data_directory": "data",
+        "backup_directory": "backup",
+        "export_directory": "exports",
+        "log_directory": "logs"
+    },
+    "files": {
+        "users": "data/users.json",
+        "prompts": "data/prompts.json",
+        "activity_log": "data/activity_log.json",
+        "search_history": "data/search_history.json",
+        "settings": "data/settings.json",
+        "logs": "logs/app.log"
+    },
+    "authentication": {
+        "max_login_attempts": 5,
+        "lockout_duration_minutes": 15,
+        "minimum_password_length": 8,
+        "session_timeout_minutes": 60,
+        "password_hash_algorithm": "sha256"
+    },
+    "prompt": {
+        "default_category": "General",
+        "minimum_rating": 1,
+        "maximum_rating": 5,
+        "max_tags_per_prompt": 20,
+        "version_history_limit": 100
+    },
+    "search": {
+        "case_sensitive": false,
+        "save_search_history": true,
+        "maximum_history": 1000,
+        "near_duplicate_threshold": 0.85
+    },
+    "backup": {
+        "auto_backup": true,
+        "backup_format": "json",
+        "max_backup_files": 20
+    },
+    "export": {
+        "default_format": "json",
+        "include_versions": true,
+        "include_statistics": true,
+        "pretty_print_json": true
+    },
+    "logging": {
+        "level": "INFO",
+        "log_rotation": false,
+        "log_function_calls": true,
+        "log_execution_time": true
+    },
+    "ui": {
+        "theme": "default",
+        "date_format": "%Y-%m-%d %H:%M:%S",
+        "show_confirmation_before_delete": true,
+        "table_style": "grid"
+    }
+}

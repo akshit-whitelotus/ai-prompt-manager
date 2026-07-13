@@ -1,0 +1,82 @@
+[
+    {
+        "name": "beginner",
+        "tag_id": "89ef43c4-2074-4743-8efc-b44d92da68ff",
+        "created_at": "2026-07-03 18:08:27",
+        "updated_at": "2026-07-03 18:19:37",
+        "usage_count": 1,
+        "is_active": true
+    },
+    {
+        "name": "advanced",
+        "tag_id": "8b493d89-d100-4b05-9c36-5f7c58d02b93",
+        "created_at": "2026-07-03 18:13:51",
+        "updated_at": "2026-07-03 18:18:25",
+        "usage_count": 2,
+        "is_active": true
+    },
+    {
+        "name": "backend",
+        "tag_id": "f7781405-f63c-4e9d-b4d9-177a82517ef5",
+        "created_at": "2026-07-03 18:14:16",
+        "updated_at": "2026-07-03 18:20:05",
+        "usage_count": 2,
+        "is_active": true
+    },
+    {
+        "name": "api",
+        "tag_id": "fc765f16-56a8-43ff-bb52-bd48d7a49646",
+        "created_at": "2026-07-03 18:14:29",
+        "updated_at": "2026-07-03 18:20:05",
+        "usage_count": 1,
+        "is_active": true
+    },
+    {
+        "name": "database",
+        "tag_id": "036fb0e4-6c2d-479c-b373-eaa3c78095f5",
+        "created_at": "2026-07-03 18:14:42",
+        "updated_at": "2026-07-03 18:18:25",
+        "usage_count": 1,
+        "is_active": true
+    },
+    {
+        "name": "security",
+        "tag_id": "0dbb2673-c437-4dff-8ff6-d9d9fcdec880",
+        "created_at": "2026-07-03 18:14:56",
+        "updated_at": "2026-07-03 18:14:56",
+        "usage_count": 0,
+        "is_active": true
+    },
+    {
+        "name": "interview",
+        "tag_id": "b42cf966-ceb8-4e2c-b6a2-ce33ae2d6b6f",
+        "created_at": "2026-07-03 18:15:20",
+        "updated_at": "2026-07-03 18:15:20",
+        "usage_count": 0,
+        "is_active": true
+    },
+    {
+        "name": "project",
+        "tag_id": "432ec15b-c418-4c5e-ac56-adda7925d086",
+        "created_at": "2026-07-03 18:15:36",
+        "updated_at": "2026-07-03 18:19:37",
+        "usage_count": 1,
+        "is_active": true
+    },
+    {
+        "name": "tutorial",
+        "tag_id": "9c809cdd-33ce-4c43-b99f-64979b57fd98",
+        "created_at": "2026-07-03 18:15:48",
+        "updated_at": "2026-07-03 18:15:48",
+        "usage_count": 0,
+        "is_active": true
+    },
+    {
+        "name": "sports",
+        "tag_id": "09ffac2b-b103-4a19-8d20-c9310679e26a",
+        "created_at": "2026-07-03 18:42:03",
+        "updated_at": "2026-07-03 18:42:03",
+        "usage_count": 1,
+        "is_active": true
+    }
+]

@@ -1,0 +1,28 @@
+[
+    {
+        "username": "admin",
+        "password_hash": "e86f78a8a3caf0b60d8e74e5942aa6d86dc150cd3c03338aef25b7d2d7e3acc7",
+        "role": "Admin",
+        "user_id": "7ac8390f-ca85-49ab-99b4-9ba8ffd28cdc",
+        "created_at": "2026-07-03 17:53:04",
+        "last_login": "2026-07-03 18:03:18",
+        "login_attempts": 0,
+        "locked_until": null,
+        "is_active": true,
+        "session_token": null,
+        "session_expiry": null
+    },
+    {
+        "username": "Akshit",
+        "password_hash": "62dd60089bc06822e81e22d7fadbb5fb38fd188b3440aac1c2c8bfc38fab4307",
+        "role": "User",
+        "user_id": "588010e6-3338-4310-a7b4-0d4e95540332",
+        "created_at": "2026-07-03 18:04:39",
+        "last_login": "2026-07-03 18:41:10",
+        "login_attempts": 0,
+        "locked_until": null,
+        "is_active": true,
+        "session_token": "27a9072f-fa75-4a13-b489-a2fdccdc47bf",
+        "session_expiry": "2026-07-03 19:41:10"
+    }
+]

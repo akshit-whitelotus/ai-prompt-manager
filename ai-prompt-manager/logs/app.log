@@ -1,0 +1,270 @@
+2026-07-03 17:53:04,961 | INFO | AI_PROMPT_MANAGER | Started:AuthService.create_default_adminArgs:<services.auth_service.AuthService object at 0x1060fde80>
+2026-07-03 17:53:04,962 | INFO | AI_PROMPT_MANAGER | Default administrator created.
+2026-07-03 17:53:04,962 | INFO | AI_PROMPT_MANAGER | Completed:AuthService.create_default_admin(0.0009s)
+2026-07-03 17:55:33,782 | INFO | AI_PROMPT_MANAGER | Started:AuthService.create_default_adminArgs:<services.auth_service.AuthService object at 0x109d15fd0>
+2026-07-03 17:55:33,782 | INFO | AI_PROMPT_MANAGER | Completed:AuthService.create_default_admin(0.0002s)
+2026-07-03 17:56:22,056 | INFO | AI_PROMPT_MANAGER | Started:AuthService.create_default_adminArgs:<services.auth_service.AuthService object at 0x106255d30>
+2026-07-03 17:56:22,056 | INFO | AI_PROMPT_MANAGER | Completed:AuthService.create_default_admin(0.0002s)
+2026-07-03 18:02:05,871 | INFO | AI_PROMPT_MANAGER | Started:AuthService.create_default_adminArgs:<services.auth_service.AuthService object at 0x107acf8c0>
+2026-07-03 18:02:05,871 | INFO | AI_PROMPT_MANAGER | Completed:AuthService.create_default_admin(0.0002s)
+2026-07-03 18:02:46,961 | INFO | AI_PROMPT_MANAGER | Started:AuthService.loginArgs:'admin', 'Admin'
+2026-07-03 18:02:46,969 | WARNING | AI_PROMPT_MANAGER | Failed login for 'admin'. Attempt 1.
+2026-07-03 18:02:46,970 | ERROR | AI_PROMPT_MANAGER | Completed:AuthService.login(0.0090s)| Exception : Invalid username or password.
+2026-07-03 18:03:18,935 | INFO | AI_PROMPT_MANAGER | Started:AuthService.loginArgs:'admin', 'Admin@123'
+2026-07-03 18:03:18,939 | INFO | AI_PROMPT_MANAGER | User 'admin' logged in.
+2026-07-03 18:03:18,940 | INFO | AI_PROMPT_MANAGER | Completed:AuthService.login(0.0048s)
+2026-07-03 18:03:18,940 | INFO | AI_PROMPT_MANAGER | Started:ActivityService.logArgs:'admin', 'LOGIN'
+2026-07-03 18:03:18,941 | INFO | AI_PROMPT_MANAGER | Completed:ActivityService.log(0.0014s)
+2026-07-03 18:04:08,481 | INFO | AI_PROMPT_MANAGER | Started:ActivityService.logArgs:'admin', 'LOGOUT'
+2026-07-03 18:04:08,485 | INFO | AI_PROMPT_MANAGER | Completed:ActivityService.log(0.0051s)
+2026-07-03 18:04:08,487 | INFO | AI_PROMPT_MANAGER | Started:AuthService.logoutArgs:<services.auth_service.AuthService object at 0x107acf8c0>
+2026-07-03 18:04:08,487 | INFO | AI_PROMPT_MANAGER | User 'admin' logged out.
+2026-07-03 18:04:08,488 | INFO | AI_PROMPT_MANAGER | Completed:AuthService.logout(0.0026s)
+2026-07-03 18:04:39,253 | INFO | AI_PROMPT_MANAGER | Started:AuthService.register_userArgs:'Akshit', 'Akshit@123', 'User'
+2026-07-03 18:04:39,261 | INFO | AI_PROMPT_MANAGER | Registered new user 'Akshit'.
+2026-07-03 18:04:39,262 | INFO | AI_PROMPT_MANAGER | Completed:AuthService.register_user(0.0088s)
+2026-07-03 18:05:09,120 | INFO | AI_PROMPT_MANAGER | Started:AuthService.loginArgs:'Akshit', 'Akshit@123'
+2026-07-03 18:05:09,126 | INFO | AI_PROMPT_MANAGER | User 'Akshit' logged in.
+2026-07-03 18:05:09,127 | INFO | AI_PROMPT_MANAGER | Completed:AuthService.login(0.0067s)
+2026-07-03 18:05:09,127 | INFO | AI_PROMPT_MANAGER | Started:ActivityService.logArgs:'Akshit', 'LOGIN'
+2026-07-03 18:05:09,128 | INFO | AI_PROMPT_MANAGER | Completed:ActivityService.log(0.0010s)
+2026-07-03 18:08:27,857 | INFO | AI_PROMPT_MANAGER | Started:TagService.create_tagArgs:'beginner'
+2026-07-03 18:08:27,861 | INFO | AI_PROMPT_MANAGER | Created tag 'beginner'.
+2026-07-03 18:08:27,861 | INFO | AI_PROMPT_MANAGER | Completed:TagService.create_tag(0.0042s)
+2026-07-03 18:08:57,151 | INFO | AI_PROMPT_MANAGER | Started:TagService.create_tagArgs:'beginner'
+2026-07-03 18:08:57,154 | ERROR | AI_PROMPT_MANAGER | Completed:TagService.create_tag(0.0032s)| Exception : Tag 'beginner' already exists.
+2026-07-03 18:11:24,334 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.create_categoryArgs:'Python', ''
+2026-07-03 18:11:24,339 | INFO | AI_PROMPT_MANAGER | Created category 'Python'.
+2026-07-03 18:11:24,339 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.create_category(0.0055s)
+2026-07-03 18:11:45,189 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.create_categoryArgs:'Java', ''
+2026-07-03 18:11:45,194 | INFO | AI_PROMPT_MANAGER | Created category 'Java'.
+2026-07-03 18:11:45,195 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.create_category(0.0066s)
+2026-07-03 18:12:03,424 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.create_categoryArgs:'AI', ''
+2026-07-03 18:12:03,426 | INFO | AI_PROMPT_MANAGER | Created category 'AI'.
+2026-07-03 18:12:03,427 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.create_category(0.0029s)
+2026-07-03 18:12:17,616 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.create_categoryArgs:'Machine Learning', ''
+2026-07-03 18:12:17,618 | INFO | AI_PROMPT_MANAGER | Created category 'Machine Learning'.
+2026-07-03 18:12:17,618 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.create_category(0.0030s)
+2026-07-03 18:12:22,043 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.create_categoryArgs:'', ''
+2026-07-03 18:12:22,043 | ERROR | AI_PROMPT_MANAGER | Completed:CategoryService.create_category(0.0004s)| Exception : Invalid category name.
+2026-07-03 18:12:35,921 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.create_categoryArgs:'SQL', ''
+2026-07-03 18:12:35,927 | INFO | AI_PROMPT_MANAGER | Created category 'SQL'.
+2026-07-03 18:12:35,928 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.create_category(0.0072s)
+2026-07-03 18:12:48,287 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.create_categoryArgs:'DevOps', ''
+2026-07-03 18:12:48,291 | INFO | AI_PROMPT_MANAGER | Created category 'DevOps'.
+2026-07-03 18:12:48,291 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.create_category(0.0039s)
+2026-07-03 18:13:01,151 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.create_categoryArgs:'FastAPI', ''
+2026-07-03 18:13:01,159 | INFO | AI_PROMPT_MANAGER | Created category 'FastAPI'.
+2026-07-03 18:13:01,159 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.create_category(0.0086s)
+2026-07-03 18:13:12,787 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.create_categoryArgs:'Testing', ''
+2026-07-03 18:13:12,791 | INFO | AI_PROMPT_MANAGER | Created category 'Testing'.
+2026-07-03 18:13:12,791 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.create_category(0.0045s)
+2026-07-03 18:13:51,366 | INFO | AI_PROMPT_MANAGER | Started:TagService.create_tagArgs:'advanced'
+2026-07-03 18:13:51,370 | INFO | AI_PROMPT_MANAGER | Created tag 'advanced'.
+2026-07-03 18:13:51,371 | INFO | AI_PROMPT_MANAGER | Completed:TagService.create_tag(0.0053s)
+2026-07-03 18:14:16,106 | INFO | AI_PROMPT_MANAGER | Started:TagService.create_tagArgs:'backend'
+2026-07-03 18:14:16,110 | INFO | AI_PROMPT_MANAGER | Created tag 'backend'.
+2026-07-03 18:14:16,110 | INFO | AI_PROMPT_MANAGER | Completed:TagService.create_tag(0.0045s)
+2026-07-03 18:14:29,783 | INFO | AI_PROMPT_MANAGER | Started:TagService.create_tagArgs:'api'
+2026-07-03 18:14:29,787 | INFO | AI_PROMPT_MANAGER | Created tag 'api'.
+2026-07-03 18:14:29,787 | INFO | AI_PROMPT_MANAGER | Completed:TagService.create_tag(0.0047s)
+2026-07-03 18:14:42,064 | INFO | AI_PROMPT_MANAGER | Started:TagService.create_tagArgs:'database'
+2026-07-03 18:14:42,068 | INFO | AI_PROMPT_MANAGER | Created tag 'database'.
+2026-07-03 18:14:42,068 | INFO | AI_PROMPT_MANAGER | Completed:TagService.create_tag(0.0038s)
+2026-07-03 18:14:56,428 | INFO | AI_PROMPT_MANAGER | Started:TagService.create_tagArgs:'security'
+2026-07-03 18:14:56,432 | INFO | AI_PROMPT_MANAGER | Created tag 'security'.
+2026-07-03 18:14:56,432 | INFO | AI_PROMPT_MANAGER | Completed:TagService.create_tag(0.0046s)
+2026-07-03 18:15:20,362 | INFO | AI_PROMPT_MANAGER | Started:TagService.create_tagArgs:'interview'
+2026-07-03 18:15:20,366 | INFO | AI_PROMPT_MANAGER | Created tag 'interview'.
+2026-07-03 18:15:20,366 | INFO | AI_PROMPT_MANAGER | Completed:TagService.create_tag(0.0051s)
+2026-07-03 18:15:36,717 | INFO | AI_PROMPT_MANAGER | Started:TagService.create_tagArgs:'project'
+2026-07-03 18:15:36,722 | INFO | AI_PROMPT_MANAGER | Created tag 'project'.
+2026-07-03 18:15:36,723 | INFO | AI_PROMPT_MANAGER | Completed:TagService.create_tag(0.0062s)
+2026-07-03 18:15:48,695 | INFO | AI_PROMPT_MANAGER | Started:TagService.create_tagArgs:'tutorial'
+2026-07-03 18:15:48,699 | INFO | AI_PROMPT_MANAGER | Created tag 'tutorial'.
+2026-07-03 18:15:48,699 | INFO | AI_PROMPT_MANAGER | Completed:TagService.create_tag(0.0050s)
+2026-07-03 18:15:58,281 | INFO | AI_PROMPT_MANAGER | Started:TagService.create_tagArgs:'backend'
+2026-07-03 18:15:58,282 | ERROR | AI_PROMPT_MANAGER | Completed:TagService.create_tag(0.0005s)| Exception : Tag 'backend' already exists.
+2026-07-03 18:16:55,348 | INFO | AI_PROMPT_MANAGER | Started:PromptService.create_promptArgs:'Python Code Reviewer', 'Review the following Python code and suggest improvements related to readability, performance, PEP8 compliance, and best practices.', 'Akshit', 'Python', ['backend', 'advanced'], 1
+2026-07-03 18:16:55,352 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.get_categoryArgs:'Python'
+2026-07-03 18:16:55,353 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.get_category(0.0004s)
+2026-07-03 18:16:55,353 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.increment_prompt_countArgs:'Python'
+2026-07-03 18:16:55,353 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.get_categoryArgs:'Python'
+2026-07-03 18:16:55,353 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.get_category(0.0001s)
+2026-07-03 18:16:55,357 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.increment_prompt_count(0.0038s)
+2026-07-03 18:16:55,357 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'backend'
+2026-07-03 18:16:55,357 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0002s)
+2026-07-03 18:16:55,357 | INFO | AI_PROMPT_MANAGER | Started:TagService.increment_usageArgs:'backend'
+2026-07-03 18:16:55,357 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'backend'
+2026-07-03 18:16:55,357 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0001s)
+2026-07-03 18:16:55,359 | INFO | AI_PROMPT_MANAGER | Completed:TagService.increment_usage(0.0013s)
+2026-07-03 18:16:55,359 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'advanced'
+2026-07-03 18:16:55,359 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0001s)
+2026-07-03 18:16:55,359 | INFO | AI_PROMPT_MANAGER | Started:TagService.increment_usageArgs:'advanced'
+2026-07-03 18:16:55,359 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'advanced'
+2026-07-03 18:16:55,359 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0001s)
+2026-07-03 18:16:55,360 | INFO | AI_PROMPT_MANAGER | Completed:TagService.increment_usage(0.0011s)
+2026-07-03 18:16:55,360 | INFO | AI_PROMPT_MANAGER | Started:VersionService.snapshotArgs:Prompt(prompt_id='4a880ad6-8a84-4eb8-a33e-5878a39b4921', title='Python Code Reviewer', category='Python'), 'Akshit'
+2026-07-03 18:16:55,360 | INFO | AI_PROMPT_MANAGER | Created version 1 for prompt '4a880ad6-8a84-4eb8-a33e-5878a39b4921'.
+2026-07-03 18:16:55,360 | INFO | AI_PROMPT_MANAGER | Completed:VersionService.snapshot(0.0003s)
+2026-07-03 18:16:55,361 | INFO | AI_PROMPT_MANAGER | Started:UndoService.pushArgs:"Create prompt 'Python Code Reviewer'", <function PromptService.create_prompt.<locals>._undo at 0x107f5d900>, <function PromptService.create_prompt.<locals>._redo at 0x107f5dd20>
+2026-07-03 18:16:55,362 | INFO | AI_PROMPT_MANAGER | Completed:UndoService.push(0.0002s)
+2026-07-03 18:16:55,362 | INFO | AI_PROMPT_MANAGER | Created prompt 'Python Code Reviewer' (4a880ad6-8a84-4eb8-a33e-5878a39b4921).
+2026-07-03 18:16:55,362 | INFO | AI_PROMPT_MANAGER | Completed:PromptService.create_prompt(0.0141s)
+2026-07-03 18:16:55,362 | INFO | AI_PROMPT_MANAGER | Started:ActivityService.logArgs:'Akshit', 'PROMPT_CREATED', 'Python Code Reviewer'
+2026-07-03 18:16:55,363 | INFO | AI_PROMPT_MANAGER | Completed:ActivityService.log(0.0012s)
+2026-07-03 18:18:25,960 | INFO | AI_PROMPT_MANAGER | Started:PromptService.create_promptArgs:'SQL Optimizer', 'Optimize this SQL query for better performance.', 'Akshit', 'SQL', ['database', 'advanced'], 4
+2026-07-03 18:18:25,963 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.get_categoryArgs:'SQL'
+2026-07-03 18:18:25,964 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.get_category(0.0003s)
+2026-07-03 18:18:25,964 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.increment_prompt_countArgs:'SQL'
+2026-07-03 18:18:25,964 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.get_categoryArgs:'SQL'
+2026-07-03 18:18:25,964 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.get_category(0.0001s)
+2026-07-03 18:18:25,967 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.increment_prompt_count(0.0034s)
+2026-07-03 18:18:25,967 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'database'
+2026-07-03 18:18:25,967 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0002s)
+2026-07-03 18:18:25,968 | INFO | AI_PROMPT_MANAGER | Started:TagService.increment_usageArgs:'database'
+2026-07-03 18:18:25,968 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'database'
+2026-07-03 18:18:25,968 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0000s)
+2026-07-03 18:18:25,969 | INFO | AI_PROMPT_MANAGER | Completed:TagService.increment_usage(0.0015s)
+2026-07-03 18:18:25,969 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'advanced'
+2026-07-03 18:18:25,969 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0001s)
+2026-07-03 18:18:25,969 | INFO | AI_PROMPT_MANAGER | Started:TagService.increment_usageArgs:'advanced'
+2026-07-03 18:18:25,969 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'advanced'
+2026-07-03 18:18:25,969 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0000s)
+2026-07-03 18:18:25,971 | INFO | AI_PROMPT_MANAGER | Completed:TagService.increment_usage(0.0014s)
+2026-07-03 18:18:25,971 | INFO | AI_PROMPT_MANAGER | Started:VersionService.snapshotArgs:Prompt(prompt_id='ada504d0-b2a7-42c2-a221-dd75f16d35cd', title='SQL Optimizer', category='SQL'), 'Akshit'
+2026-07-03 18:18:25,971 | INFO | AI_PROMPT_MANAGER | Created version 1 for prompt 'ada504d0-b2a7-42c2-a221-dd75f16d35cd'.
+2026-07-03 18:18:25,971 | INFO | AI_PROMPT_MANAGER | Completed:VersionService.snapshot(0.0003s)
+2026-07-03 18:18:25,978 | INFO | AI_PROMPT_MANAGER | Started:UndoService.pushArgs:"Create prompt 'SQL Optimizer'", <function PromptService.create_prompt.<locals>._undo at 0x107f5de80>, <function PromptService.create_prompt.<locals>._redo at 0x107f5ecf0>
+2026-07-03 18:18:25,978 | INFO | AI_PROMPT_MANAGER | Completed:UndoService.push(0.0002s)
+2026-07-03 18:18:25,979 | INFO | AI_PROMPT_MANAGER | Created prompt 'SQL Optimizer' (ada504d0-b2a7-42c2-a221-dd75f16d35cd).
+2026-07-03 18:18:25,979 | INFO | AI_PROMPT_MANAGER | Completed:PromptService.create_prompt(0.0191s)
+2026-07-03 18:18:25,979 | INFO | AI_PROMPT_MANAGER | Started:ActivityService.logArgs:'Akshit', 'PROMPT_CREATED', 'SQL Optimizer'
+2026-07-03 18:18:25,979 | INFO | AI_PROMPT_MANAGER | Completed:ActivityService.log(0.0008s)
+2026-07-03 18:19:37,342 | INFO | AI_PROMPT_MANAGER | Started:PromptService.create_promptArgs:'Resume Generator', 'Generate a modern ATS friendly resume.', 'Akshit', 'AI', ['project', 'beginner'], 3
+2026-07-03 18:19:37,344 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.get_categoryArgs:'AI'
+2026-07-03 18:19:37,345 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.get_category(0.0003s)
+2026-07-03 18:19:37,345 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.increment_prompt_countArgs:'AI'
+2026-07-03 18:19:37,345 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.get_categoryArgs:'AI'
+2026-07-03 18:19:37,345 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.get_category(0.0001s)
+2026-07-03 18:19:37,348 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.increment_prompt_count(0.0033s)
+2026-07-03 18:19:37,348 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'project'
+2026-07-03 18:19:37,348 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0001s)
+2026-07-03 18:19:37,348 | INFO | AI_PROMPT_MANAGER | Started:TagService.increment_usageArgs:'project'
+2026-07-03 18:19:37,348 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'project'
+2026-07-03 18:19:37,348 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0001s)
+2026-07-03 18:19:37,350 | INFO | AI_PROMPT_MANAGER | Completed:TagService.increment_usage(0.0012s)
+2026-07-03 18:19:37,350 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'beginner'
+2026-07-03 18:19:37,350 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0001s)
+2026-07-03 18:19:37,350 | INFO | AI_PROMPT_MANAGER | Started:TagService.increment_usageArgs:'beginner'
+2026-07-03 18:19:37,350 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'beginner'
+2026-07-03 18:19:37,350 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0000s)
+2026-07-03 18:19:37,351 | INFO | AI_PROMPT_MANAGER | Completed:TagService.increment_usage(0.0010s)
+2026-07-03 18:19:37,351 | INFO | AI_PROMPT_MANAGER | Started:VersionService.snapshotArgs:Prompt(prompt_id='72b913cb-26fd-42ec-85bf-d8a172b0fb02', title='Resume Generator', category='AI'), 'Akshit'
+2026-07-03 18:19:37,351 | INFO | AI_PROMPT_MANAGER | Created version 1 for prompt '72b913cb-26fd-42ec-85bf-d8a172b0fb02'.
+2026-07-03 18:19:37,351 | INFO | AI_PROMPT_MANAGER | Completed:VersionService.snapshot(0.0002s)
+2026-07-03 18:19:37,352 | INFO | AI_PROMPT_MANAGER | Started:UndoService.pushArgs:"Create prompt 'Resume Generator'", <function PromptService.create_prompt.<locals>._undo at 0x107f5eda0>, <function PromptService.create_prompt.<locals>._redo at 0x107f5fd70>
+2026-07-03 18:19:37,352 | INFO | AI_PROMPT_MANAGER | Completed:UndoService.push(0.0002s)
+2026-07-03 18:19:37,352 | INFO | AI_PROMPT_MANAGER | Created prompt 'Resume Generator' (72b913cb-26fd-42ec-85bf-d8a172b0fb02).
+2026-07-03 18:19:37,353 | INFO | AI_PROMPT_MANAGER | Completed:PromptService.create_prompt(0.0114s)
+2026-07-03 18:19:37,353 | INFO | AI_PROMPT_MANAGER | Started:ActivityService.logArgs:'Akshit', 'PROMPT_CREATED', 'Resume Generator'
+2026-07-03 18:19:37,354 | INFO | AI_PROMPT_MANAGER | Completed:ActivityService.log(0.0012s)
+2026-07-03 18:20:05,136 | INFO | AI_PROMPT_MANAGER | Started:PromptService.create_promptArgs:'FastAPI API Builder', 'Create CRUD endpoints using FastAPI.', 'Akshit', 'FastAPI', ['backend', 'api'], 5
+2026-07-03 18:20:05,139 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.get_categoryArgs:'FastAPI'
+2026-07-03 18:20:05,139 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.get_category(0.0002s)
+2026-07-03 18:20:05,139 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.increment_prompt_countArgs:'FastAPI'
+2026-07-03 18:20:05,139 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.get_categoryArgs:'FastAPI'
+2026-07-03 18:20:05,139 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.get_category(0.0001s)
+2026-07-03 18:20:05,143 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.increment_prompt_count(0.0041s)
+2026-07-03 18:20:05,143 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'backend'
+2026-07-03 18:20:05,143 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0001s)
+2026-07-03 18:20:05,144 | INFO | AI_PROMPT_MANAGER | Started:TagService.increment_usageArgs:'backend'
+2026-07-03 18:20:05,144 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'backend'
+2026-07-03 18:20:05,144 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0000s)
+2026-07-03 18:20:05,145 | INFO | AI_PROMPT_MANAGER | Completed:TagService.increment_usage(0.0012s)
+2026-07-03 18:20:05,145 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'api'
+2026-07-03 18:20:05,145 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0001s)
+2026-07-03 18:20:05,145 | INFO | AI_PROMPT_MANAGER | Started:TagService.increment_usageArgs:'api'
+2026-07-03 18:20:05,145 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'api'
+2026-07-03 18:20:05,145 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0000s)
+2026-07-03 18:20:05,146 | INFO | AI_PROMPT_MANAGER | Completed:TagService.increment_usage(0.0009s)
+2026-07-03 18:20:05,146 | INFO | AI_PROMPT_MANAGER | Started:VersionService.snapshotArgs:Prompt(prompt_id='3ad79dc0-d787-4d34-88f5-4b26dffa45de', title='FastAPI API Builder', category='FastAPI'), 'Akshit'
+2026-07-03 18:20:05,146 | INFO | AI_PROMPT_MANAGER | Created version 1 for prompt '3ad79dc0-d787-4d34-88f5-4b26dffa45de'.
+2026-07-03 18:20:05,147 | INFO | AI_PROMPT_MANAGER | Completed:VersionService.snapshot(0.0005s)
+2026-07-03 18:20:05,148 | INFO | AI_PROMPT_MANAGER | Started:UndoService.pushArgs:"Create prompt 'FastAPI API Builder'", <function PromptService.create_prompt.<locals>._undo at 0x107f78250>, <function PromptService.create_prompt.<locals>._redo at 0x107f78eb0>
+2026-07-03 18:20:05,149 | INFO | AI_PROMPT_MANAGER | Completed:UndoService.push(0.0001s)
+2026-07-03 18:20:05,149 | INFO | AI_PROMPT_MANAGER | Created prompt 'FastAPI API Builder' (3ad79dc0-d787-4d34-88f5-4b26dffa45de).
+2026-07-03 18:20:05,149 | INFO | AI_PROMPT_MANAGER | Completed:PromptService.create_prompt(0.0133s)
+2026-07-03 18:20:05,149 | INFO | AI_PROMPT_MANAGER | Started:ActivityService.logArgs:'Akshit', 'PROMPT_CREATED', 'FastAPI API Builder'
+2026-07-03 18:20:05,150 | INFO | AI_PROMPT_MANAGER | Completed:ActivityService.log(0.0008s)
+2026-07-03 18:21:03,959 | INFO | AI_PROMPT_MANAGER | Started:AuthService.create_default_adminArgs:<services.auth_service.AuthService object at 0x1083eb8c0>
+2026-07-03 18:21:03,962 | INFO | AI_PROMPT_MANAGER | Completed:AuthService.create_default_admin(0.0027s)
+2026-07-03 18:21:13,416 | INFO | AI_PROMPT_MANAGER | Started:AuthService.loginArgs:'Akshit', 'Akshit@123'
+2026-07-03 18:21:13,421 | INFO | AI_PROMPT_MANAGER | User 'Akshit' logged in.
+2026-07-03 18:21:13,421 | INFO | AI_PROMPT_MANAGER | Completed:AuthService.login(0.0051s)
+2026-07-03 18:21:13,421 | INFO | AI_PROMPT_MANAGER | Started:ActivityService.logArgs:'Akshit', 'LOGIN'
+2026-07-03 18:21:13,423 | INFO | AI_PROMPT_MANAGER | Completed:ActivityService.log(0.0016s)
+2026-07-03 18:21:33,517 | INFO | AI_PROMPT_MANAGER | Started:PromptService.list_promptsArgs:<services.prompt_service.PromptService object at 0x108550050>, include_all=True
+2026-07-03 18:21:33,518 | INFO | AI_PROMPT_MANAGER | Completed:PromptService.list_prompts(0.0023s)
+2026-07-03 18:21:40,501 | INFO | AI_PROMPT_MANAGER | Started:SearchService.searchArgs:[Prompt(prompt_id='4a880ad6-8a84-4eb8-a33e-5878a39b4921', title='Python Code Reviewer', category='Python'), Prompt(prompt_id='ada504d0-b2a7-42c2-a221-dd75f16d35cd', title='SQL Optimizer', category='SQL'), Prompt(prompt_id='72b913cb-26fd-42ec-85bf-d8a172b0fb02', title='Resume Generator', category='AI'), Prompt(prompt_id='3ad79dc0-d787-4d34-88f5-4b26dffa45de', title='FastAPI API Builder', category='FastAPI')], 'python', username='Akshit'
+2026-07-03 18:21:40,511 | INFO | AI_PROMPT_MANAGER | Completed:SearchService.search(0.0107s)
+2026-07-03 18:21:57,203 | INFO | AI_PROMPT_MANAGER | Started:PromptService.list_promptsArgs:<services.prompt_service.PromptService object at 0x108550050>, include_all=True
+2026-07-03 18:21:57,205 | INFO | AI_PROMPT_MANAGER | Completed:PromptService.list_prompts(0.0024s)
+2026-07-03 18:22:01,257 | INFO | AI_PROMPT_MANAGER | Started:SearchService.searchArgs:[Prompt(prompt_id='4a880ad6-8a84-4eb8-a33e-5878a39b4921', title='Python Code Reviewer', category='Python'), Prompt(prompt_id='ada504d0-b2a7-42c2-a221-dd75f16d35cd', title='SQL Optimizer', category='SQL'), Prompt(prompt_id='72b913cb-26fd-42ec-85bf-d8a172b0fb02', title='Resume Generator', category='AI'), Prompt(prompt_id='3ad79dc0-d787-4d34-88f5-4b26dffa45de', title='FastAPI API Builder', category='FastAPI')], 'rev', username='Akshit'
+2026-07-03 18:22:01,259 | INFO | AI_PROMPT_MANAGER | Completed:SearchService.search(0.0023s)
+2026-07-03 18:22:40,915 | INFO | AI_PROMPT_MANAGER | Started:PromptService.list_promptsArgs:<services.prompt_service.PromptService object at 0x108550050>, include_all=True
+2026-07-03 18:22:40,917 | INFO | AI_PROMPT_MANAGER | Completed:PromptService.list_prompts(0.0019s)
+2026-07-03 18:26:46,958 | INFO | AI_PROMPT_MANAGER | Started:PromptService.list_promptsArgs:<services.prompt_service.PromptService object at 0x108550050>, include_all=True
+2026-07-03 18:26:46,960 | INFO | AI_PROMPT_MANAGER | Completed:PromptService.list_prompts(0.0026s)
+2026-07-03 18:26:46,961 | INFO | AI_PROMPT_MANAGER | Started:PromptService.get_promptArgs:'4a880ad6-8a84-4eb8-a33e-5878a39b4921'
+2026-07-03 18:26:46,961 | INFO | AI_PROMPT_MANAGER | Completed:PromptService.get_prompt(0.0001s)
+2026-07-03 18:26:46,961 | INFO | AI_PROMPT_MANAGER | Started:PromptService.mark_favouriteArgs:'4a880ad6-8a84-4eb8-a33e-5878a39b4921'
+2026-07-03 18:26:46,961 | INFO | AI_PROMPT_MANAGER | Started:PromptService.get_promptArgs:'4a880ad6-8a84-4eb8-a33e-5878a39b4921'
+2026-07-03 18:26:46,961 | INFO | AI_PROMPT_MANAGER | Completed:PromptService.get_prompt(0.0001s)
+2026-07-03 18:26:46,965 | INFO | AI_PROMPT_MANAGER | Completed:PromptService.mark_favourite(0.0039s)
+2026-07-03 18:27:13,393 | INFO | AI_PROMPT_MANAGER | Started:PromptService.list_promptsArgs:<services.prompt_service.PromptService object at 0x108550050>, include_all=True
+2026-07-03 18:27:13,394 | INFO | AI_PROMPT_MANAGER | Completed:PromptService.list_prompts(0.0015s)
+2026-07-03 18:27:13,395 | INFO | AI_PROMPT_MANAGER | Started:ExportService.export_csvArgs:[Prompt(prompt_id='4a880ad6-8a84-4eb8-a33e-5878a39b4921', title='Python Code Reviewer', category='Python'), Prompt(prompt_id='ada504d0-b2a7-42c2-a221-dd75f16d35cd', title='SQL Optimizer', category='SQL'), Prompt(prompt_id='72b913cb-26fd-42ec-85bf-d8a172b0fb02', title='Resume Generator', category='AI'), Prompt(prompt_id='3ad79dc0-d787-4d34-88f5-4b26dffa45de', title='FastAPI API Builder', category='FastAPI')], 'prompts'
+2026-07-03 18:27:13,397 | INFO | AI_PROMPT_MANAGER | Exported 4 prompts to '/Users/sunilchavda/Desktop/Akshit/Day-9/AI_PROMPT_MANAGER/exports/prompts'.
+2026-07-03 18:27:13,397 | INFO | AI_PROMPT_MANAGER | Completed:ExportService.export_csv(0.0021s)
+2026-07-03 18:30:10,674 | INFO | AI_PROMPT_MANAGER | Started:AuthService.create_default_adminArgs:<services.auth_service.AuthService object at 0x105dcf8c0>
+2026-07-03 18:30:10,675 | INFO | AI_PROMPT_MANAGER | Completed:AuthService.create_default_admin(0.0002s)
+2026-07-03 18:30:14,932 | INFO | AI_PROMPT_MANAGER | Started:AuthService.create_default_adminArgs:<services.auth_service.AuthService object at 0x1081838c0>
+2026-07-03 18:30:14,932 | INFO | AI_PROMPT_MANAGER | Completed:AuthService.create_default_admin(0.0001s)
+2026-07-03 18:30:46,230 | INFO | AI_PROMPT_MANAGER | Started:AuthService.create_default_adminArgs:<services.auth_service.AuthService object at 0x10a383230>
+2026-07-03 18:30:46,230 | INFO | AI_PROMPT_MANAGER | Completed:AuthService.create_default_admin(0.0001s)
+2026-07-03 18:40:50,417 | INFO | AI_PROMPT_MANAGER | Started:AuthService.create_default_adminArgs:<services.auth_service.AuthService object at 0x105e43230>
+2026-07-03 18:40:50,417 | INFO | AI_PROMPT_MANAGER | Completed:AuthService.create_default_admin(0.0001s)
+2026-07-03 18:41:10,067 | INFO | AI_PROMPT_MANAGER | Started:AuthService.loginArgs:'Akshit', 'Akshit@123'
+2026-07-03 18:41:10,072 | INFO | AI_PROMPT_MANAGER | User 'Akshit' logged in.
+2026-07-03 18:41:10,073 | INFO | AI_PROMPT_MANAGER | Completed:AuthService.login(0.0056s)
+2026-07-03 18:41:10,073 | INFO | AI_PROMPT_MANAGER | Started:ActivityService.logArgs:'Akshit', 'LOGIN'
+2026-07-03 18:41:10,074 | INFO | AI_PROMPT_MANAGER | Completed:ActivityService.log(0.0018s)
+2026-07-03 18:42:03,341 | INFO | AI_PROMPT_MANAGER | Started:PromptService.create_promptArgs:'sports', 'cricket data', 'Akshit', 'Openings', ['sports'], 4
+2026-07-03 18:42:03,344 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.get_categoryArgs:'Openings'
+2026-07-03 18:42:03,344 | ERROR | AI_PROMPT_MANAGER | Completed:CategoryService.get_category(0.0002s)| Exception : Category 'Openings' not found.
+2026-07-03 18:42:03,344 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.create_categoryArgs:'Openings'
+2026-07-03 18:42:03,347 | INFO | AI_PROMPT_MANAGER | Created category 'Openings'.
+2026-07-03 18:42:03,348 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.create_category(0.0033s)
+2026-07-03 18:42:03,348 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.increment_prompt_countArgs:'Openings'
+2026-07-03 18:42:03,348 | INFO | AI_PROMPT_MANAGER | Started:CategoryService.get_categoryArgs:'Openings'
+2026-07-03 18:42:03,348 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.get_category(0.0002s)
+2026-07-03 18:42:03,350 | INFO | AI_PROMPT_MANAGER | Completed:CategoryService.increment_prompt_count(0.0018s)
+2026-07-03 18:42:03,350 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'sports'
+2026-07-03 18:42:03,350 | ERROR | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0002s)| Exception : Tag 'sports' not found.
+2026-07-03 18:42:03,350 | INFO | AI_PROMPT_MANAGER | Started:TagService.create_tagArgs:'sports'
+2026-07-03 18:42:03,351 | INFO | AI_PROMPT_MANAGER | Created tag 'sports'.
+2026-07-03 18:42:03,351 | INFO | AI_PROMPT_MANAGER | Completed:TagService.create_tag(0.0014s)
+2026-07-03 18:42:03,352 | INFO | AI_PROMPT_MANAGER | Started:TagService.increment_usageArgs:'sports'
+2026-07-03 18:42:03,352 | INFO | AI_PROMPT_MANAGER | Started:TagService.get_tagArgs:'sports'
+2026-07-03 18:42:03,352 | INFO | AI_PROMPT_MANAGER | Completed:TagService.get_tag(0.0001s)
+2026-07-03 18:42:03,353 | INFO | AI_PROMPT_MANAGER | Completed:TagService.increment_usage(0.0014s)
+2026-07-03 18:42:03,353 | INFO | AI_PROMPT_MANAGER | Started:VersionService.snapshotArgs:Prompt(prompt_id='8e618596-99ec-43d3-9f10-66c4dcd252cb', title='sports', category='Openings'), 'Akshit'
+2026-07-03 18:42:03,353 | INFO | AI_PROMPT_MANAGER | Created version 1 for prompt '8e618596-99ec-43d3-9f10-66c4dcd252cb'.
+2026-07-03 18:42:03,353 | INFO | AI_PROMPT_MANAGER | Completed:VersionService.snapshot(0.0003s)
+2026-07-03 18:42:03,356 | INFO | AI_PROMPT_MANAGER | Started:UndoService.pushArgs:"Create prompt 'sports'", <function PromptService.create_prompt.<locals>._undo at 0x106040900>, <function PromptService.create_prompt.<locals>._redo at 0x106040860>
+2026-07-03 18:42:03,356 | INFO | AI_PROMPT_MANAGER | Completed:UndoService.push(0.0001s)
+2026-07-03 18:42:03,356 | INFO | AI_PROMPT_MANAGER | Created prompt 'sports' (8e618596-99ec-43d3-9f10-66c4dcd252cb).
+2026-07-03 18:42:03,356 | INFO | AI_PROMPT_MANAGER | Completed:PromptService.create_prompt(0.0156s)
+2026-07-03 18:42:03,356 | INFO | AI_PROMPT_MANAGER | Started:ActivityService.logArgs:'Akshit', 'PROMPT_CREATED', 'sports'
+2026-07-03 18:42:03,358 | INFO | AI_PROMPT_MANAGER | Completed:ActivityService.log(0.0017s)

@@ -1,0 +1,5 @@
+prompt_id,title,content,category,tags,rating,status,is_favourite,is_pinned,created_by,created_at,updated_at,usage_count,view_count
+4a880ad6-8a84-4eb8-a33e-5878a39b4921,Python Code Reviewer,"Review the following Python code and suggest improvements related to readability, performance, PEP8 compliance, and best practices.",Python,"backend, advanced",1,Active,Yes,No,Akshit,2026-07-03 18:16:55,2026-07-03 18:26:46,0,0
+ada504d0-b2a7-42c2-a221-dd75f16d35cd,SQL Optimizer,Optimize this SQL query for better performance.,SQL,"database, advanced",4,Active,No,No,Akshit,2026-07-03 18:18:25,2026-07-03 18:18:25,0,0
+72b913cb-26fd-42ec-85bf-d8a172b0fb02,Resume Generator,Generate a modern ATS friendly resume.,AI,"project, beginner",3,Active,No,No,Akshit,2026-07-03 18:19:37,2026-07-03 18:19:37,0,0
+3ad79dc0-d787-4d34-88f5-4b26dffa45de,FastAPI API Builder,Create CRUD endpoints using FastAPI.,FastAPI,"backend, api",5,Active,No,No,Akshit,2026-07-03 18:20:05,2026-07-03 18:20:05,0,0
